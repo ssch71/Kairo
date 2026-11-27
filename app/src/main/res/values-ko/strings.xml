@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kairo</string>
+    <string name="assistant_title">Kairo</string>
+    <string name="assistant_subtitle">Kairo 에이전트 • Gemma 4 기반</string>
+    <string name="new_chat">새 채팅</string>
+    <string name="incognito_chat">시크릿</string>
+    <string name="incognito_banner">시크릿 모드 사용 중 • 메모리 및 개인 정보 미사용 • 24시간 후 자동 삭제</string>
+    <string name="exit_incognito">종료</string>
+    <string name="settings_title">설정</string>
+    <string name="whats_new_title">v%1$s의 새로운 기능</string>
+    <string name="got_it">확인</string>
+    <string name="preferred_language">기본 언어</string>
+    <string name="model_lang_prompt_title">AI 답변에도 %1$s를 사용할까요?</string>
+    <string name="model_lang_prompt_body">Kairo의 AI 답변 언어도 %1$s로 설정할까요?</string>
+    <string name="model_lang_yes">%1$s 사용</string>
+    <string name="model_lang_keep">현재 설정 유지</string>
+    <string name="multi_agent_title">멀티 에이전트 협업</string>
+    <string name="multi_agent_subtitle">복잡한 작업을 플래너와 신시사이저 에이전트로 나눠 처리합니다 (CPU 사용량 및 발열 증가)</string>
+    <string name="confirm_action_title">작업 확인</string>
+    <string name="allow">허용</string>
+    <string name="cancel">취소</string>
+    <string name="delete">삭제</string>
+    <string name="delete_chat_title">채팅을 삭제할까요?</string>
+    <string name="clear_all_chats_title">모든 채팅을 삭제할까요?</string>
+    <string name="clear_all">모두 삭제</string>
+    <string name="ask_kairo">Kairo에게 물어보기</string>
+    <string name="listening">듣는 중…</string>
+    <string name="release_notes">릴리스 노트</string>
+    <string name="privacy_terms_credits">개인정보 처리방침, 약관 및 크레딧</string>
+    <string name="recent_chats">최근 항목</string>
+    <string name="clear">지우기</string>
+    <string name="refresh">새로고침</string>
+    <string name="replay_tour">앱 둘러보기 다시 보기</string>
+    <string name="support_paypal">프로젝트 후원 (PayPal)</string>
+    <string name="memory_label">메모리 (%1$d)</string>
+    <string name="connections_label">연결</string>
+    <string name="thinking_locally">기기에서 생각하는 중</string>
+    <string name="think_harder_cd">더 깊이 생각하기</string>
+    <string name="skip">건너뛰기</string>
+    <string name="next">다음</string>
+    <string name="back">이전</string>
+    <string name="continue_label">계속</string>
+    <string name="ready_question">준비됐나요?</string>
+    <string name="get_started">시작하기</string>
+    <string name="read_policy">읽기</string>
+    <string name="agree_privacy_title">개인정보 처리방침에 동의합니다</string>
+    <string name="agree_privacy_sub">기본적으로 기기에서 처리되며, 클라우드 AI는 직접 켠 경우에만 사용됩니다.</string>
+    <string name="welcome_title">Kairo에 오신 것을 환영합니다</string>
+    <string name="welcome_sub">발음: /kaj/roo/ (카이루) • 100%% 온디바이스</string>
+    <string name="welcome_desc">Gemma 4 기반의 개인용 Android AI 에이전트입니다. 프롬프트, 음성, 이미지, 화면 정보는 기기 밖으로 나가지 않습니다.</string>
+    <string name="personalize_title">Kairo 맞춤 설정</string>
+    <string name="personalize_sub">Kairo가 부를 이름과 기본 사용 환경을 선택하세요.</string>
+    <string name="compat_title">호환성 및 엔진</string>
+    <string name="compat_sub">온디바이스 AI 백엔드를 확인하거나 로컬 모델 엔드포인트를 설정하세요.</string>
+    <string name="permissions_title">권한 및 개인정보</string>
+    <string name="permissions_sub">모든 권한은 선택 사항이며 100%% 기기에서만 사용됩니다.</string>
+    <string name="tour_ready_cta">준비됐나요? 직접 사용해 보세요!</string>
+    <string name="prompt_battery">배터리랑 저장 공간 상태 알려줘</string>
+    <string name="prompt_weather">지금 날씨 어때?</string>
+    <string name="prompt_time">지금 몇 시야?</string>
+    <string name="prompt_chess">이 체스 포지션 분석하고 최선의 수를 추천해 줘</string>
+    <string name="settings_section_agent">에이전트 및 성능</string>
+    <string name="settings_section_data">메모리 및 연결</string>
+    <string name="settings_section_updates">업데이트 및 릴리스</string>
+    <string name="setting_wake_word_title">\"Hey Kairo\" 호출어</string>
+    <string name="setting_wake_word_sub">백그라운드에서 핸즈프리로 호출어(/kaj/roo/) 감지</string>
+    <string name="setting_nerd_stats_title">실시간 성능 지표 (tok/s, RAM)</string>
+    <string name="setting_nerd_stats_sub">온디바이스 처리 속도를 실시간으로 표시</string>
+    <string name="setting_mini_mode_title">커버 화면 미니 모드 오버레이</string>
+    <string name="setting_mini_mode_sub">답변이 시작될 때까지 작은 알약 모양 오버레이로 표시</string>
+    <string name="setting_root_title">루트 / 셸 파워 모드</string>
+    <string name="setting_root_sub">Kairo가 로컬 셸 명령을 실행하도록 허용 (실행 전 확인)</string>
+    <string name="updates_card_title">앱 업데이트</string>
+    <string name="check_now">지금 확인</string>
+    <string name="update_available_label">업데이트 가능: v%1$s</string>
+    <string name="download_update">업데이트 APK 다운로드</string>
+    <string name="up_to_date_label">최신 버전을 사용 중입니다 (v%1$s)</string>
+    <string name="tap_check_updates">GitHub에서 업데이트를 확인하려면 지금 확인을 누르세요.</string>
+    <string name="credits_twidget">설정 애니메이션 및 One UI 위젯 코어는 Twidget에서 영감을 받았습니다 (크레딧: thatjoshguy67).</string>
+    <string name="greeting_morning">좋은 아침이에요</string>
+    <string name="greeting_afternoon">좋은 오후예요</string>
+    <string name="greeting_evening">좋은 저녁이에요</string>
+    <string name="greeting_sub">무엇을 도와드릴까요?</string>
+    <string name="qa_weather">날씨</string>
+    <string name="qa_time">현재 시각</string>
+    <string name="qa_battery">기기 상태</string>
+    <string name="qa_chess">체스 코치</string>
+    <string name="qa_image">사진 찾기</string>
+    <string name="qa_memory">클립보드 불러오기</string>
+    <string name="setup_name_hint">이름 (메모리에 저장됨)</string>
+    <string name="setup_system_checks">시스템 확인</string>
+    <string name="setup_recheck">다시 확인</string>
+    <string name="setup_backend_mode">백엔드 모드</string>
+    <string name="setup_aicore_model">AICore 모델</string>
+    <string name="setup_bypass_title">호환성 확인 건너뛰기</string>
+    <string name="setup_bypass_sub">AICore 또는 SoC 허용 목록을 사용할 수 없어도 계속 진행</string>
+    <string name="setup_incompat_title">호환되지 않는 기기로 확인됨</string>
+    <string name="setup_bypass_btn">건너뛰고 계속하기</string>
+    <string name="setup_final_sub">Gemma 4가 기기의 NPU에서 로컬로 설정되었으며 클라우드 원격 분석은 전혀 없습니다.</string>
+
+    <!-- Check updates on startup -->
+    <string name="check_updates_startup_title">시작 시 업데이트 확인</string>
+    <string name="check_updates_startup_sub">Kairo를 열 때 GitHub에서 새 릴리스를 자동으로 확인</string>
+
+    <!-- Re-run setup -->
+    <string name="rerun_setup">설정 마법사 다시 실행</string>
+
+    <!-- Plugins section -->
+    <string name="plugins_section_title">플러그인 및 확장 기능</string>
+    <string name="plugins_empty">설치된 Kairo 플러그인 APK가 없습니다. 테마, 언어 또는 도구 플러그인 APK를 설치해 Kairo를 확장하세요.</string>
+    <string name="plugin_reload_title">테마를 적용하려면 다시 불러올까요?</string>
+    <string name="plugin_reload_body">&quot;%1$s&quot;을(를) 적용하려면 Kairo를 다시 불러와야 합니다. 지금 다시 불러올까요?</string>
+    <string name="plugin_reload_now">지금 다시 불러오기</string>
+    <string name="plugin_later">나중에</string>
+    <string name="plugin_use_lang_title">지금 %1$s를 사용할까요?</string>
+    <string name="plugin_use_lang_body">Kairo의 UI와 AI 답변 언어를 지금 %1$s로 바꿀까요?</string>
+    <string name="plugin_use_now">지금 사용</string>
+    <string name="plugin_enable_only">활성화만 하기</string>
+
+    <!-- Drawer -->
+    <string name="drawer_kairo_by">Kairo • 제작: DaManMikey</string>
+    <string name="drawer_on_device">온디바이스 • GEMMA 4</string>
+    <string name="drawer_about_kairo">Kairo 정보</string>
+    <string name="drawer_release_notes">릴리스 노트</string>
+    <string name="drawer_privacy_credits">개인정보 처리방침, 약관 및 크레딧</string>
+    <string name="drawer_wake_word">\"Hey Kairo\" 호출어</string>
+    <string name="drawer_search_placeholder">최근 채팅 검색</string>
+    <string name="drawer_no_chats_yet">최근 채팅이 없습니다.</string>
+    <string name="drawer_no_matching_chats">일치하는 채팅이 없습니다.</string>
+
+    <!-- Dialogs -->
+    <string name="clear_all_chats_body">기기에 저장된 대화 %1$d개가 모두 영구적으로 삭제됩니다.</string>
+    <string name="delete_chat_body">로컬 채팅 기록에서 &quot;%1$s&quot;을(를) 삭제할까요? 되돌릴 수 없습니다.</string>
+    <string name="confirm_action_body">Kairo가 `%1$s`을(를) 실행하려고 합니다:\n\n%2$s\n\n이 작업을 허용할까요?</string>
+    <string name="confirm_action_colon">작업 확인: %1$s</string>
+    <string name="not_now">나중에</string>
+
+    <!-- Home screen example prompts -->
+    <string name="example_battery">배터리 및 상태 확인</string>
+    <string name="example_notifications">놓친 알림 요약해 줘</string>
+    <string name="example_alarm">오전 7시 30분 알람 맞춰 줘</string>
+    <string name="example_capabilities">뭘 할 수 있어?</string>
+
+    <!-- Quick action shortcuts -->
+    <string name="qa_catchup">알림 요약</string>
+    <string name="qa_catchup_prompt">최근 알림 요약해 줘</string>
+    <string name="qa_health">오늘의 건강</string>
+    <string name="qa_health_prompt">Health Connect에서 오늘 걸음 수랑 심박수 확인해 줘</string>
+    <string name="qa_alarm">7:30 알람</string>
+    <string name="qa_alarm_prompt">오전 7시 30분에 알람 맞춰 줘</string>
+    <string name="qa_flashlight">손전등 켜기</string>
+    <string name="qa_flashlight_prompt">손전등 켜 줘</string>
+    <string name="qa_battery_short">배터리</string>
+    <string name="qa_battery_prompt">배터리 상태 알려줘</string>
+    <string name="qa_call">전화…</string>
+    <string name="qa_call_prompt">전화 걸어 줘: </string>
+    <string name="qa_text">문자…</string>
+    <string name="qa_text_prompt">문자 보내 줘: </string>
+    <string name="qa_send_image">이미지 보내기</string>
+    <string name="qa_send_image_prompt">이 이미지 보내 줘</string>
+    <string name="qa_remember">기억하기</string>
+    <string name="qa_remember_prompt">이거 기억해 줘: </string>
+
+    <!-- Image attached -->
+    <string name="image_attached">이미지 첨부됨</string>
+
+    <!-- Permission status -->
+    <string name="perm_granted">허용됨</string>
+
+    <!-- Connections sheet -->
+    <string name="connections_title">연결 및 권한</string>
+    <string name="connections_body">선택 사항인 Android 권한과 고급 기능을 관리합니다. 모든 처리는 기기에서 이루어집니다.</string>
+    <string name="conn_perm_microphone">마이크</string>
+    <string name="conn_perm_microphone_sub">음성 프롬프트 및 호출어</string>
+    <string name="conn_perm_location">위치</string>
+    <string name="conn_perm_location_sub">현재 지역 날씨, 주변 장소 및 GPS 정보</string>
+    <string name="conn_perm_contacts">연락처</string>
+    <string name="conn_perm_contacts_sub">이름으로 전화 걸기 및 문자 보내기</string>
+    <string name="conn_perm_calling">바로 전화 걸기</string>
+    <string name="conn_perm_calling_sub">전화를 바로 겁니다</string>
+    <string name="conn_perm_notifications">알림 요약</string>
+    <string name="conn_perm_notifications_sub">읽지 않은 메시지 요약</string>
+    <string name="conn_perm_health">Health Connect</string>
+    <string name="conn_perm_health_sub">걸음 수, 심박수, 수면, 거리, 칼로리 및 운동</string>
+    <string name="conn_perm_brightness">시스템 밝기</string>
+    <string name="conn_perm_brightness_sub">화면 밝기 조절</string>
+    <string name="conn_perm_root_title">루트 / 셸 파워 모드</string>
+    <string name="conn_perm_root_sub">요청 시 셸 / 루트 명령 실행 허용</string>
+    <string name="conn_perm_nerd_title">실시간 성능 지표 (tok/s, RAM)</string>
+    <string name="conn_perm_nerd_sub">추론 속도 및 메모리 사용량 표시</string>
+    <string name="conn_perm_mini_title">커버 화면 미니 모드 오버레이</string>
+    <string name="conn_perm_mini_sub">답변이 시작될 때까지 작은 알약 모양 오버레이로 시작</string>
+    <string name="connected_apps_title">연결된 앱 및 작업</string>
+    <string name="connected_apps_body">• 분할 화면 멀티태스킹 (두 앱을 나란히 열기)\n• Spotify 및 시스템 미디어 제어 (재생, 일시정지, 다음, 이전)\n• WhatsApp, 문자, 전화 및 이메일\n• 지도 길안내, 주변 검색 및 YouTube\n• 시계 알람/타이머, 캘린더 일정 및 Play 스토어\n• 홈 화면 및 커버 화면 위젯</string>
+
+    <!-- Disclosure dialogs -->
+    <string name="disclosure_mic_title">마이크 접근</string>
+    <string name="disclosure_mic_body">마이크 버튼을 누르거나 \'Hey Kairo\' 호출어를 켠 경우에만 사용됩니다. 오디오는 기기에서 처리되며 업로드되지 않습니다.</string>
+    <string name="disclosure_location_title">위치 접근</string>
+    <string name="disclosure_location_body">날씨나 주변 장소 등 위치 관련 질문을 할 때만 사용됩니다. 좌표는 100%% 기기에만 남습니다.</string>
+    <string name="disclosure_contacts_title">연락처 접근</string>
+    <string name="disclosure_contacts_body">말하거나 입력한 연락처 이름을 전화번호나 이메일로 찾는 용도로만 기기에서 사용됩니다.</string>
+    <string name="disclosure_calling_title">바로 전화 걸기 접근</string>
+    <string name="disclosure_calling_body">요청 시 전화 앱에서 멈추지 않고 Kairo가 바로 전화를 걸 수 있게 합니다.</string>
+    <string name="disclosure_notif_title">알림 요약</string>
+    <string name="disclosure_notif_body">읽지 않은 알림을 기기 메모리에서만 읽어 놓친 내용을 Kairo가 요약할 수 있게 합니다.</string>
+    <string name="disclosure_health_title">Health Connect 접근</string>
+    <string name="disclosure_health_body">Health Connect의 피트니스 및 수면 데이터를 기기 내 개인 요약 용도로만 읽습니다.</string>
+    <string name="disclosure_brightness_title">시스템 설정 변경</string>
+    <string name="disclosure_brightness_body">요청 시 Kairo가 화면 밝기를 직접 조절할 수 있게 합니다.</string>
+    <string name="disclosure_onboard_mic_body">Kairo는 마이크 버튼을 누르거나 선택 사항인 \'Hey Kairo\' 호출어 감지를 켠 경우에만 마이크를 사용합니다. 오디오는 기기에서 처리되며 업로드되지 않습니다.</string>
+    <string name="disclosure_onboard_assistant_title">기본 디지털 어시스턴트</string>
+    <string name="disclosure_onboard_assistant_body">Kairo를 디지털 어시스턴트로 설정하면 \'화면에 대해 묻기\'를 실행했을 때만 화면 텍스트나 스크린샷을 일시적으로 가져옵니다. 저장되거나 업로드되지 않습니다.</string>
+
+    <!-- Privacy sheet -->
+    <string name="privacy_sheet_title">개인정보 처리방침, 서비스 약관 및 크레딧</string>
+    <string name="privacy_local_label">100%% 로컬 온디바이스 에이전트</string>
+    <string name="privacy_body">• 모든 프롬프트, 이미지, 화면 정보, 알림, 음성 텍스트 변환은 Android AICore(Gemma 4) 또는 직접 설정한 로컬 모델 엔드포인트를 통해 기기에서 처리됩니다.\n• 최근 채팅과 저장된 메모리는 앱 전용 저장 공간에만 저장되며 언제든지 삭제할 수 있습니다.\n• 분석, 광고, 추적 SDK가 전혀 없습니다.</string>
+    <string name="terms_label">서비스 약관 (MIT)</string>
+    <string name="terms_body">Kairo는 MIT 라이선스에 따라 어떠한 보증 없이 제공되는 오픈소스 소프트웨어입니다. AI가 생성한 답변과 기기 작업은 항상 직접 확인하세요.</string>
+    <string name="credits_source_label">크레딧 및 소스 코드</string>
+    <string name="credits_body">Kairo (/kaj/roo/) • 제작: DaManMikey • 온디바이스 Gemma 4 기반</string>
+    <string name="btn_damanmikey_me">damanmikey.me</string>
+    <string name="btn_source_code">소스 코드</string>
+
+    <!-- Release notes sheet -->
+    <string name="release_notes_all_filter">전체</string>
+    <string name="release_notes_loading">불러오는 중…</string>
+    <string name="btn_open_github_releases">GitHub 릴리스 열기</string>
+    <string name="no_releases_loaded">아직 불러온 릴리스가 없습니다.</string>
+    <string name="btn_download_apk">APK 다운로드</string>
+
+    <!-- Memory sheet -->
+    <string name="memory_sheet_title">Kairo 메모리</string>
+    <string name="memory_clear_all">모두 지우기</string>
+    <string name="memory_body">Kairo는 중요한 정보를 &lt;memory&gt; 태그로 자동 저장하고 모든 채팅에 반영합니다.</string>
+    <string name="memory_add_placeholder">메모리 추가…</string>
+    <string name="memory_save">저장</string>
+    <string name="no_memories_yet">저장된 메모리가 없습니다.</string>
+
+    <!-- AICore model sheet -->
+    <string name="aicore_model_title">AICore 모델</string>
+    <string name="aicore_auto_label">자동 (사용 가능한 최적 모델)</string>
+    <string name="aicore_auto_sub">안정 버전을 우선 사용하고, 필요 시 프리뷰로 전환</string>
+    <string name="btn_download_gemma4">Gemma 4 다운로드</string>
+    <string name="btn_warmup_gemma4">Gemma 4 예열</string>
+    <string name="warming_up">예열 중…</string>
+    <string name="btn_set_digital_assistant">기본 디지털 어시스턴트로 설정</string>
+    <string name="cloud_ai_active">클라우드 AI 사용 중 (%1$s)</string>
+    <string name="cloud_ai_privacy_warning">클라우드 AI를 사용하는 동안에는 개인정보 보호가 보장되지 않습니다.</string>
+    <string name="btn_disable_cloud">클라우드 AI 끄기</string>
+
+    <!-- Onboarding step 3 & 4 -->
+    <string name="onboarding_voice_title">핵심 어시스턴트 및 음성</string>
+    <string name="onboarding_voice_body">Kairo와 대화하는 방법과 어떤 앱 위에서든 Kairo를 불러오는 방법을 설정하세요. 둘 다 선택 사항이며 100%% 기기에서 실행됩니다.</string>
+    <string name="onboarding_connections_title">스마트 연결 (선택 사항)</string>
+    <string name="onboarding_connections_body">Kairo를 기기의 앱 및 데이터와 연결하세요. 원하는 항목은 건너뛰고 나중에 설정에서 켤 수 있습니다.</string>
+    <string name="perm_microphone">마이크</string>
+    <string name="perm_microphone_sub">음성 프롬프트, 핸즈프리 받아쓰기, 선택 사항인 \'Hey Kairo\' 호출어 감지를 사용할 수 있습니다. 오디오는 기기에서 텍스트로 변환되며 외부로 전송되지 않습니다.</string>
+    <string name="perm_digital_assistant">기본 디지털 어시스턴트</string>
+    <string name="perm_digital_assistant_sub">측면 버튼이나 모서리 스와이프로 어떤 앱 위에서든 플로팅 오버레이를 열고 화면에 대해 물어볼 수 있습니다.</string>
+    <string name="perm_location">위치</string>
+    <string name="perm_location_sub">주변 장소, 현재 지역 날씨, 현재 도시/주소를 물어볼 때 기기에서만 사용됩니다. 좌표는 기기 밖으로 나가지 않습니다.</string>
+    <string name="perm_contacts">연락처</string>
+    <string name="perm_contacts_sub">&quot;엄마한테 전화해&quot;나 &quot;WhatsApp으로 Alex한테 문자 보내&quot;처럼 전화번호 없이 이름만으로 사람을 찾을 수 있습니다.</string>
+    <string name="perm_calling">바로 전화 걸기</string>
+    <string name="perm_calling_sub">요청 시 전화 앱만 여는 대신 바로 전화를 걸 수 있습니다.</string>
+    <string name="perm_notifications">알림 요약</string>
+    <string name="perm_notifications_sub">읽지 않은 알림(WhatsApp, Telegram, Discord, 문자)을 기기에서 읽어 놓친 내용을 Kairo가 요약할 수 있습니다.</string>
+    <string name="perm_health">Health Connect</string>
+    <string name="perm_health_sub">Health Connect에서 오늘의 걸음 수, 심박수, 수면, 거리, 칼로리, 운동 기록을 읽어 기기 내 개인 건강 요약을 제공합니다.</string>
+    <string name="perm_set_up">설정</string>
+    <string name="perm_allow">허용</string>
+    <string name="perm_continue">계속</string>
+    <string name="perm_not_now">나중에</string>
+
+    <!-- Onboarding privacy banner -->
+    <string name="onboard_privacy_header">100%% 온디바이스 • 클라우드 업로드 없음</string>
+    <string name="onboard_privacy_compact">음성, 위치, 연락처, 메모리 등 모든 정보는 휴대폰에만 남습니다.</string>
+    <string name="onboard_privacy_full">채팅, 메모리, 음성, 사진, 위치, 화면 정보는 모두 기기 칩에서 로컬로 처리됩니다. 분석도, 추적도, 서버도 없습니다.</string>
+
+    <!-- Onboarding compat step -->
+    <string name="setup_aicore_supported">AICore 지원 — 추가 설정 필요</string>
+    <string name="setup_aicore_supported_body">이 기기의 SoC(%1$s)는 AICore를 지원하지만 아직 활성화되지 않았습니다. 개발자 옵션 → 디버깅 → AICore에서 프리뷰 스위치를 켠 다음 다시 확인을 누르세요.</string>
+    <string name="setup_incompat_body">이 기기의 SoC(%1$s)는 Snapdragon 8 Elite / Tensor G5 이상 허용 목록에 없으며, AICore/로컬 엔드포인트도 준비되지 않았습니다. 이 확인을 건너뛰고 계속할 수 있습니다.</string>
+    <string name="setup_local_endpoint_hint">로컬 모델 엔드포인트 (선택 사항)</string>
+    <string name="setup_auto_best">자동 (사용 가능한 최적 모델)</string>
+
+    <!-- Onboarding final step -->
+    <string name="onboarding_welcome_name">환영합니다, %1$s님</string>
+    <string name="onboarding_welcome_default">모든 준비 완료, 시작할까요?</string>
+
+    <!-- About -->
+    <string name="about_title">Kairo 정보</string>
+    <string name="about_app_name">Kairo</string>
+    <string name="about_version">v%1$s • 100%% 온디바이스 • 오픈소스 (MIT)</string>
+    <string name="about_summary">Kairo는 Android AICore를 통해 Gemma 4로 구동되는 개인용 로컬 Android AI 에이전트입니다. 클라우드 추론 없이 기기에서 실행되며, 플로팅 어시스턴트 오버레이, 화면 정보 인식, 음성 호출, 실제 Android 도구 호출, 독립형 APK 플러그인을 제공합니다.</string>
+    <string name="about_credits_title">크레딧</string>
+    <string name="about_links_title">링크</string>
+    <string name="about_credit_damanmikey">DaManMikey</string>
+    <string name="about_credit_damanmikey_role">제작자 및 리드 개발자 (damanmikey.me)</string>
+    <string name="about_credit_joshguy">ThatJoshGuy (thatjoshguy67)</string>
+    <string name="about_credit_joshguy_role">Twidget 설정 애니메이션, One UI 위젯 코어 및 oneui-icons</string>
+    <string name="about_credit_tribalfs">tribalfs</string>
+    <string name="about_credit_tribalfs_role">One UI 디자인 시스템 참고 (oneui-design)</string>
+    <string name="about_link_website">웹사이트 및 직접 다운로드</string>
+    <string name="about_link_website_sub">kairo.mikeyslabs.xyz</string>
+    <string name="about_link_telegram">Telegram 그룹 및 지원</string>
+    <string name="about_link_telegram_sub">t.me/kairoassistant</string>
+    <string name="about_link_github">GitHub 소스 코드 (MIT)</string>
+    <string name="about_link_github_sub">github.com/DaDevMikey/Kairo</string>
+    <string name="about_link_releases">릴리스 및 플러그인</string>
+    <string name="about_link_releases_sub">github.com/DaDevMikey/Kairo/releases</string>
+    <string name="about_link_plugin_docs">플러그인 SDK 가이드</string>
+    <string name="about_link_plugin_docs_sub">PLUGINS.md</string>
+    <string name="about_link_privacy">개인정보 처리방침</string>
+    <string name="about_link_privacy_sub">kairo.mikeyslabs.xyz/privacy.html</string>
+    <string name="about_link_terms">서비스 약관</string>
+    <string name="about_link_terms_sub">kairo.mikeyslabs.xyz/terms.html</string>
+    <string name="about_link_support">프로젝트 후원 (PayPal)</string>
+    <string name="about_link_support_sub">paypal.me/DaManMikey</string>
+
+    <!-- Persona / Modes -->
+    <string name="persona_default">기본</string>
+    <string name="persona_roast">독설</string>
+    <string name="persona_tldr">세 줄 요약</string>
+    <string name="persona_dev">개발자 모드</string>
+    <string name="persona_grammar">문법 / 답장</string>
+    <string name="persona_chess">체스 코치</string>
+
+    <!-- Welcome greetings -->
+    <string name="greeting_1">시작해 볼까요</string>
+    <string name="greeting_2">무슨 생각 하고 계세요?</string>
+    <string name="greeting_3">언제든 준비됐어요</string>
+    <string name="greeting_4">온전히 로컬에서. 온전히 당신의 것.</string>
+    <string name="greeting_5">무엇이든 묻고, 무엇이든 시키세요.</string>
+    <string name="greeting_6">당신의 칩, 당신의 규칙.</string>
+</resources>
